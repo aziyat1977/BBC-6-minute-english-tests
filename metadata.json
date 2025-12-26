@@ -1,0 +1,7 @@
+{
+  "name": "Cullen IELTS Nexus 2.0",
+  "description": "An immersive 3D IELTS mastery platform featuring AI-powered tutoring and deep linguistic analysis of Pauline Cullen's materials.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
