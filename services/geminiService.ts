@@ -39,7 +39,7 @@ export const analyzeAnswer = async (question: string, userAnswer: string, correc
 export const analyzePronunciation = async (audioBase64: string, mimeType: string, expectedText: string) => {
   try {
     const response = await ai.models.generateContent({
-      model: 'gemini-2.5-flash-native-audio-preview-09-2025',
+      model: 'gemini-3-flash-preview',
       contents: {
         parts: [
           {
